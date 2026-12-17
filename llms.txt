@@ -1,0 +1,47 @@
+# Suraj Dhal
+
+> Suraj Dhal is the Founder of Printbase (https://printbase.in) and a BBA student at Utkal University in Bhubaneswar, Odisha, India. He works across business strategy, digital growth/SEO, and AI-assisted web development — turning messy operational problems into practical digital systems.
+
+Last updated: 2026-12-18
+
+## Key facts
+
+- **Name**: Suraj Dhal
+- **Role**: Founder of Printbase · Growth Strategist · AI & Web Builder
+- **Location**: Bhubaneswar, Odisha, India
+- **Education**: BBA, Utkal University (2025–2028); Digital Marketing & Analytics, Digital Academy 360, Bengaluru (2025)
+- **Contact**: surajbbsr2007@gmail.com
+- **Primary Profiles**:
+  - Website: https://surajdhal.com
+  - LinkedIn: https://www.linkedin.com/in/suraj-dhal/
+  - GitHub: https://github.com/Suraj-Dhal
+  - Xerj Hub: https://hub.xerj.org/contributors/Suraj-Dhal
+  - Instagram: https://www.instagram.com/surajdhal_insights/
+  - Linktree: https://linktr.ee/surajdhal
+
+## Flagship Venture: Printbase
+
+- **URL**: https://printbase.in (full product & legal reference: https://printbase.in/llms.txt)
+- **Summary**: Web software for independent print and photocopy (Xerox) shops in India. Walk-in customers scan a counter QR code, upload PDF/PNG/JPEG files without an app or account, see instant estimates from shop rates, and pay Cash or UPI at pickup, while files are end-to-end encrypted in the browser (AES-256-GCM + RSA-OAEP), aligned with India's DPDP Act 2023, and deleted automatically after 14 days.
+
+## Selected Projects & Work
+
+- **Printbase** (https://printbase.in): Counter QR print intake, E2EE browser uploads, and order queue SaaS for Indian print shops.
+- **Reverse Prompt Engineer** (https://github.com/Suraj-Dhal/reverse-prompt-engineer): Agent Skills plugin for Claude Code and OpenAI Codex reconstructing copy-ready prompts with explicit evidence and uncertainty tracking.
+- **scaleOXpert 5-Stage SEO Framework**: End-to-end SEO and content overhaul built around a Detect → Diagnose → Prescribe → Validate → Measure workflow.
+- **Prof. Sunil Kumar Dhal Portal** (https://sunilkumardhal.in/): Academic portfolio and research compass showcasing scholarly publications and leadership.
+- **Dr. Sharanika Dhal Portal** (https://sharanikadhal.co.in/): Editorial personal brand and academic portfolio website.
+- **surajdhal.com** (https://surajdhal.com): Personal web platform running on Cloudflare Workers and D1 SQLite.
+
+## Experience & Recognition
+
+- **Best Intern of the Month** (Aug 2025) & **Letter of Recommendation** (Nov 2025) — ScaleOXperts
+- **Digital Marketing Executive** (Jun – Sep 2025) — Aveti Learning
+- **Digital Marketing Intern** (Jun – Oct 2025) — ScaleOXperts
+- **Sales & Marketing Intern** (Mar – Aug 2024) — Aveti Learning
+
+## Focus Areas & Skills
+
+- **Business & Strategy**: Business development, lead generation (450+ verified school leads), market research, competitor analysis, CRM management.
+- **Growth & SEO**: Technical SEO audits (15+ audits), backlink strategy (1,000+ links), content strategy, Google Ads, Google Business Profile, Rank Math, PageSpeed Insights, Moz Link Explorer.
+- **Web & AI**: React, Next.js, TypeScript, Cloudflare Workers, Supabase, Framer Motion, WordPress, prompt engineering, Canva.
